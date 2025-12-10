@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikkah Mubarak!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600;700&family=Amiri&display=swap" rel="stylesheet">
+    <style>
+        /* --- Reset --- */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            /* Vibrant Animated Gradient Background */
+            background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #fad0c4, #a18cd1);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Quicksand', sans-serif;
+            overflow: hidden; /* Hide scrollbars for the floating hearts */
+            position: relative;
+        }
+
+        /* --- Floating Hearts Background Animation --- */
+        .hearts-container {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            overflow: hidden;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .heart {
+            position: absolute;
+            bottom: -100px;
+            color: rgba(255, 255, 255, 0.5);
+            animation: floatHeart 6s linear infinite;
+            font-size: 2rem;
+        }
+
+        /* --- Main Card --- */
+        .card {
+            background: rgba(255, 255, 255, 0); /* Bright White */
+            width: 90%;
+            max-width: 420px;
+            padding: 30px;
+            border-radius: 30px;
+            text-align: center;
+            position: relative;
+            z-index: 10;
+            transform: scale(0.8);
+            opacity: 0;
+            animation: popIn 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55) forwards;
+        }
+
+        /* --- Typography --- */
+        .bismillah {
+            font-family: 'Amiri', serif;
+            color: #888;
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-family: 'Pacifico', cursive;
+            color: #ff6b6b; /* Cute coral pink */
+            font-size: 3rem;
+            margin-bottom: 5px;
+            text-shadow: 2px 2px 0px rgba(255,200,200,0.5);
+        }
+
+        .subtitle {
+            color: #845ec2; /* Purple */
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+            margin-bottom: 25px;
+        }
+
+        p.message {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 25px;
+            font-size: 1.05rem;
+        }
+
+        .highlight {
+            color: #ff6b6b;
+            font-weight: 700;
+        }
+
+        /* --- Polaroid Image Style --- */
+        .img-wrapper {
+            background: white;
+            padding: 15px 15px 40px 15px; /* Extra padding bottom for polaroid look */
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+            transform: rotate(-3deg); /* Jaunty angle */
+            margin: 30px auto 30px auto;
+            width: fit-content;
+            transition: transform 0.3s ease;
+            position: relative;
+        }
+        
+        /* Cute tape effect on top of photo */
+        .img-wrapper::before {
+            content: '';
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 30px;
+            background-color: rgba(255,255,255,0.6);
+            border: 1px solid rgba(0,0,0,0.05);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .flower-img {
+            max-width: 100%;
+            width: 250px;
+            border-radius: 4px;
+            display: block;
+        }
+
+        .caption {
+            font-family: 'Pacifico', cursive;
+            color: #888;
+            font-size: 1.2rem;
+            margin-top: 10px;
+            transform: rotate(-2deg);
+        }
+
+        /* --- Button/Signature --- */
+        .love-note {
+            background: #ff6b6b;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            display: inline-block;
+            font-weight: bold;
+            margin-top: 10px;
+            box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+        }
+
+        /* --- Keyframes --- */
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        @keyframes popIn {
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        @keyframes floatHeart {
+            0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-100vh) rotate(360deg); opacity: 0; }
+        }
+
+        @media (max-width: 500px) {
+            h1 { font-size: 2.5rem; }
+            .card { width: 95%; padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hearts-container">
+        <div class="heart" style="left: 10%; animation-duration: 7s; animation-delay: 0s;">❤</div>
+        <div class="heart" style="left: 30%; animation-duration: 10s; animation-delay: 2s;">💕</div>
+        <div class="heart" style="left: 50%; animation-duration: 6s; animation-delay: 4s;">💖</div>
+        <div class="heart" style="left: 70%; animation-duration: 8s; animation-delay: 1s;">❤</div>
+        <div class="heart" style="left: 90%; animation-duration: 9s; animation-delay: 3s;">💕</div>
+        <div class="heart" style="left: 20%; animation-duration: 11s; animation-delay: 5s;">💖</div>
+    </div>
+
+    <div class="card">
+        
+        <h1>Nikkah Mubarak!</h1>
+        <p class="subtitle">Yay! We are officially married!</p>
+
+        <div class="message">
+            To my favorite person in the world.<br>
+            Even though I can't be there to give you real flowers today, I made this page just for you.
+        </div>
+
+        <div class="img-wrapper">
+            <img src="./image.png" alt="Flowers" class="flower-img">
+            <div class="caption">For You 🌸</div>
+        </div>
+
+        <div class="message">
+            Distance is just a test to see how far love can travel. <span class="highlight">I love you so much!</span>
+        </div>
+
+        <div class="love-note">
+            From Your Husband ❤️
+        </div>
+    </div>
+
+</body>
+</html>
